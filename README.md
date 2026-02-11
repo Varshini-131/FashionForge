@@ -1,0 +1,2 @@
+# FashionForge
+GENAI PROJECT
